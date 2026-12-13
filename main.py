@@ -1,7 +1,7 @@
-import glob,bisect as b
+import bisect,glob
 i,=glob.glob('/input/*')
-e=open(f'/output/{i[7:-2]}out','w');n=next
-for t in' '*n(r:=map(int,open(i).read().split())):
+r,e=map(int,open(i).read().split()),open('/out'+i[3:-2]+'out','w')
+for t in' '*next(r):
 	s=[]
-	for t in' '*n(r):a=n(r);t=b.bisect(s,a-1);s[t:t+1]=a,
+	for t in' '*next(r):t=bisect.bisect(s,a:=next(r));s[t:t+1]=a+1,
 	print(len(s),file=e)
